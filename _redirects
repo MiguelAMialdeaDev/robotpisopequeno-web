@@ -1,3 +1,0 @@
-# Muchas herramientas (y algún rastreador) buscan /sitemap.xml a secas. Astro
-# genera sitemap-index.xml, así que se redirige en vez de devolver un 404.
-/sitemap.xml   /sitemap-index.xml   301
