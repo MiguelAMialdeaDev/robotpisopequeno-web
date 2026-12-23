@@ -1,6 +1,11 @@
 # RobotPisoPequeño.es
 
-> Guía independiente de robots aspirador para pisos pequeños (menos de 40 m²) en España. Comparamos por autonomía, ruido, fregado y navegación, a partir de los datos que publica cada marca (no probamos los robots). Nos financiamos con el Programa de Afiliados de Amazon.
+> Guía independiente de robots aspirador para pisos pequeños (menos de 40 m²) en España. Comparamos por medidas, ruido, fregado y navegación, a partir de los datos que publica cada marca (no probamos los robots). Nos financiamos con el Programa de Afiliados de Amazon.
+
+## Medidas
+- [Robots bajos: altura de cada modelo y comprobador para el hueco del sofá](https://robotpisopequeno.es/robot-aspirador-bajo/)
+- [Robots pequeños por ancho, alto y base](https://robotpisopequeno.es/robot-aspirador-pequeno/)
+- [Xiaomi E5, S20, S40C o S40: diferencias con datos oficiales](https://robotpisopequeno.es/comparar/xiaomi-e5-s20-s40c-s40/)
 
 ## Comparativas por necesidad
 - [Gama económica para menos de 40 m²](https://robotpisopequeno.es/robot-aspirador-barato/)
@@ -8,10 +13,13 @@
 - [Pelo de mascotas](https://robotpisopequeno.es/robot-aspirador-para-mascotas/)
 - [Con láser/LiDAR y mapeo](https://robotpisopequeno.es/robot-aspirador-con-laser/)
 - [Los más silenciosos (por dB)](https://robotpisopequeno.es/robot-aspirador-silencioso/)
-- [Con base de autovaciado](https://robotpisopequeno.es/robot-aspirador-con-autovaciado/)
-- [Robots Cecotec](https://robotpisopequeno.es/robot-aspirador-cecotec/)
+- [Con autovaciado, y cuánto mide cada base](https://robotpisopequeno.es/robot-aspirador-con-autovaciado/)
+- [Cecotec: Conga M10 Advance, M60 y M80](https://robotpisopequeno.es/robot-aspirador-cecotec/)
 
 ## Reviews de modelos
+- [iRobot Roomba Mini](https://robotpisopequeno.es/reviews/roomba-mini/)
+- [Xiaomi Robot Vacuum E5](https://robotpisopequeno.es/reviews/xiaomi-robot-vacuum-e5/)
+- [TP-Link Tapo RV20 Max Plus](https://robotpisopequeno.es/reviews/tapo-rv20-max-plus/)
 - [Lefant M210P](https://robotpisopequeno.es/reviews/lefant-m210p/)
 - [Roborock Q7 Max](https://robotpisopequeno.es/reviews/roborock-q7-max/)
 - [Xiaomi Robot Vacuum X10](https://robotpisopequeno.es/reviews/xiaomi-robot-vacuum-x10/)
@@ -45,6 +53,6 @@
 - [Quiénes somos y cómo analizamos](https://robotpisopequeno.es/quienes-somos/)
 
 ## Datos clave
-- Modelos analizados: 11 · Artículos: 13
+- Modelos con ficha: 14 · Otros modelos solo con medidas oficiales: 10 · Artículos: 13
 - Independiente: ninguna marca paga por aparecer.
 - Monetización: Programa de Afiliados de Amazon (enlaces rel="sponsored"), sin coste extra para el lector.
