@@ -20,6 +20,8 @@
 - [iRobot Roomba Mini](https://robotpisopequeno.es/reviews/roomba-mini/)
 - [Xiaomi Robot Vacuum E5](https://robotpisopequeno.es/reviews/xiaomi-robot-vacuum-e5/)
 - [TP-Link Tapo RV20 Max Plus](https://robotpisopequeno.es/reviews/tapo-rv20-max-plus/)
+- [SwitchBot K11+](https://robotpisopequeno.es/reviews/switchbot-k11-plus/)
+- [Xiaomi Robot Vacuum S40C](https://robotpisopequeno.es/reviews/xiaomi-robot-vacuum-s40c/)
 - [Lefant M210P](https://robotpisopequeno.es/reviews/lefant-m210p/)
 - [Roborock Q7 Max](https://robotpisopequeno.es/reviews/roborock-q7-max/)
 - [Xiaomi Robot Vacuum X10](https://robotpisopequeno.es/reviews/xiaomi-robot-vacuum-x10/)
@@ -53,6 +55,6 @@
 - [Quiénes somos y cómo analizamos](https://robotpisopequeno.es/quienes-somos/)
 
 ## Datos clave
-- Modelos con ficha: 14 · Otros modelos solo con medidas oficiales: 10 · Artículos: 13
+- Modelos con ficha: 16 · Otros modelos solo con medidas oficiales: 10 · Artículos: 13
 - Independiente: ninguna marca paga por aparecer.
 - Monetización: Programa de Afiliados de Amazon (enlaces rel="sponsored"), sin coste extra para el lector.
